@@ -23,7 +23,7 @@ a saturated bed and uniform flow.
 Requires Python 3.10 or newer.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/h-livv/coffee-flow.git
 cd coffee-flow
 python -m venv .venv
 source .venv/bin/activate
