@@ -3,6 +3,8 @@
 A 1D finite volume model of pour-over coffee extraction. Water flows down through a bed of
 grounds, dissolves coffee out of the grains as it goes, and drains into the cup.
 
+> **Status:** Archived (Dec 2026). Output: a 1D finite-volume model of pour-over extraction with configurable pour schedules, a test suite and figures. Not under development.
+
 ![Bed animation](figures/bed.gif)
 
 The project asks one question: **how does the pour schedule affect how evenly
